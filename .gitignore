@@ -1,0 +1,17 @@
+target/
+.m2-repository/
+.maven-user/
+.tools/
+node_modules/
+dist/
+*.tsbuildinfo
+frontend/node_modules/
+frontend/dist/
+frontend/vite.config.js
+frontend/vite.config.d.ts
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+

@@ -1,0 +1,21 @@
+server:
+  port: 8079
+
+spring:
+  application:
+    name: oneview-operations-brief
+  jackson:
+    default-property-inclusion: non_null
+
+oneview:
+  data:
+    location: classpath:service-usage.json
+  cors:
+    allowed-origin: ${ONEVIEW_UI_ORIGIN:http://localhost:5173}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
